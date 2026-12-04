@@ -1,0 +1,13 @@
+quarkus:
+  datasource:
+    db-kind: postgresql
+    username: postgres
+    password: Admin@123456
+    jdbc:
+      url: jdbc:postgresql://localhost:5432/pro_db
+
+"%dev":
+  quarkus:
+    hibernate-orm:
+      schema-management:
+        strategy: update
